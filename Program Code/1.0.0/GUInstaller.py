@@ -358,7 +358,7 @@ class AboutDialog(QDialog):
         
         # GitHub链接
         github_btn = QPushButton(translator.tr('github_repo'))
-        github_btn.clicked.connect(lambda: webbrowser.open("https://github.com"))
+        github_btn.clicked.connect(lambda: webbrowser.open("https://github.com/JerryShiWen/GUInstaller"))
         links_layout.addWidget(github_btn)
         
         # 文档链接
@@ -368,7 +368,7 @@ class AboutDialog(QDialog):
         
         # 报告问题
         issue_btn = QPushButton(translator.tr('report_issue'))
-        issue_btn.clicked.connect(lambda: webbrowser.open("https://github.com/issues"))
+        issue_btn.clicked.connect(lambda: webbrowser.open("https://github.com/JerryShiWen/GUInstaller/issues"))
         links_layout.addWidget(issue_btn)
         
         layout.addWidget(links_widget)
